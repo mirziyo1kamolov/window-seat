@@ -1,0 +1,8 @@
+{
+  "name": "Window Seat",
+  "description": "Generate photorealistic window views based on live weather and specific locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
